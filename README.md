@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="AVL Tree cover" width="100%" />
+<img src="AVL-Tree-cover-rounded.png" alt="AVL Tree cover" width="100%" />
 
 # AVL Tree
 
